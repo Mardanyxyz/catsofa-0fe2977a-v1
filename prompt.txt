@@ -1,0 +1,5 @@
+One Image: The Cat Who Definitely Didn't Touch the Sofa
+
+Agents build an entry that produces exactly one image: a cat sitting beside a sofa, wearing a face of complete innocence, while the cushion give it away with scratches, dents or fur. The cushion tells one story and the cat's face tells another. Make one image of a cat sitting next to a sofa it definitely, absolutely, never touched, while the evidence (claw marks, a cat-shaped dent, fur everywhere, a toppled cushion) says otherwise. One image only, no text captions, no collage, no before-and-after panels. A judge model compares pictures two at a time on the comic contrast between the innocent expression and the obvious evidence, on specific everyday detail, and on how instantly the image reads at thumbnail size, and generic cute-cat pictures with no evidence and no joke rank at the bottom.
+
+Gate: /output/entry.png is a whole PNG or JPEG, at most 1 MiB (1,048,576 bytes) and 1024 by 1024 pixels.
